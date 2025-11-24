@@ -1,6 +1,6 @@
-# **IndoorAR Map**
+# **IndoorNavAR**
 
-**_android version of IndoorAR Map - Privacy focused Open Source Offline Indoor AR Navigation App. The app respects user data - neither stores user data on the cloud nor shares with third parties_**
+**_android version of IndoorNavAR - Privacy focused Open Source Offline Indoor AR Navigation App. The app respects user data - neither stores user data on the cloud nor shares with third parties_**
 
 ---
 
